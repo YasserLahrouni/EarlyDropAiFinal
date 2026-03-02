@@ -1,0 +1,32 @@
+# Environnement
+venv/
+env/
+ENV/
+
+# Base de données
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+
+# Configuration
+.env
+.venv
+
+# IDE
+.vscode/
+.idea/
+
+# Modèles ML
+ml_model/*.pkl
+ml_model/*.joblib
+
+# Données
+data/*.csv
+data/*.json
