@@ -1,4 +1,12 @@
 venv/ 
 __pycache__/ 
 *.pyc 
+*.pyo 
+*.pyd 
+*.swp 
+.vscode/ 
+.idea/ 
+*.log 
 .env 
+instance/ 
+*.sqlite3 
