@@ -1,4 +1,3 @@
-# a voir apres !! (inclut User, Etudiant, DonneesAcademiques, Prediction, Recommandation comme dans ton guide)
 # backend/app/db/models.py
 from sqlalchemy import Column, Integer, String, Float, DateTime, ForeignKey, JSON
 from sqlalchemy.orm import relationship
@@ -64,6 +63,9 @@ class Prediction(Base):
     etudiant_id = Column(Integer, ForeignKey("etudiants.id"), nullable=False)
     donnees_academiques_id = Column(Integer, ForeignKey("donnees_academiques.id"), nullable=True)
     date_prediction = Column(DateTime(timezone=True), server_default=func.now())
+    
+    # 👇 NOUVEAU CHAMP AJOUTÉ (conforme au cahier des charges)
+    created_at = Column(DateTime(timezone=True), server_default=func.now())
     
     niveau_risque = Column(Integer, nullable=False)  # 0: Stable, 1: Warning, 2: Critical
     probabilite_stable = Column(Float, nullable=True)
